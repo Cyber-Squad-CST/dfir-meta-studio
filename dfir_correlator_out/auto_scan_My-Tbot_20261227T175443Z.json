@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-27T17:54:43.808557+00:00",
+  "target": "/data/data/com.termux/files/home/My-Tbot",
+  "counts": {
+    "total": 3,
+    "json": 2,
+    "svg": 0,
+    "text": 1,
+    "other": 0
+  },
+  "files": [
+    {
+      "file": "/data/data/com.termux/files/home/My-Tbot/bot_config.json",
+      "ext": ".json",
+      "size": 928,
+      "sha256": "663a0277a4946680e8690e9ddd8267d7c29fec9046cb2f6bcbd7a932e929762e",
+      "status": "ok",
+      "summary": {
+        "artifact_count": 0,
+        "eof_anomalies": 0,
+        "gps_records": 0,
+        "timeline_events": 0
+      },
+      "eof_items": [],
+      "gps_items": []
+    },
+    {
+      "file": "/data/data/com.termux/files/home/My-Tbot/logs/bot_events.json",
+      "ext": ".json",
+      "size": 1072,
+      "sha256": "4e0588a91fad81bf62325ab3d1962fb943ac74b04bd8f1423749bf26bef0c607",
+      "status": "ok",
+      "summary": {
+        "artifact_count": 4,
+        "eof_anomalies": 0,
+        "gps_records": 0,
+        "timeline_events": 0
+      },
+      "eof_items": [],
+      "gps_items": []
+    },
+    {
+      "file": "/data/data/com.termux/files/home/My-Tbot/Tbot_studio.py",
+      "ext": ".py",
+      "size": 39828,
+      "sha256": "9f103fe883918805df5427075a296f27154634acfa5849b11a9295fd03f0a2c0",
+      "status": "ok",
+      "details": {
+        "file": "/data/data/com.termux/files/home/My-Tbot/Tbot_studio.py",
+        "size": 39828,
+        "hashes_file": {
+          "size": 39828,
+          "md5": "219b747f76d3a6cf085993ae70648cbc",
+          "sha1": "5453e27f47f54696c3a6b5b9c87ef01715c4431e",
+          "sha256": "9f103fe883918805df5427075a296f27154634acfa5849b11a9295fd03f0a2c0",
+          "sha512": "78027d2e4e30efcc66dad6b468a18a1e79a9a572c64dd0d0fce0eee7dd91c23476b3b2d2d28ef7b71f8371255d123df486fa3610f452d20d34216e292aa27edd"
+        },
+        "lines": 1037,
+        "hashes": {
+          "md5": [],
+          "sha1": [],
+          "sha256": [],
+          "sha512": []
+        },
+        "ips": [],
+        "urls": [
+          "https://...",
+          "https://github.com"
+        ],
+        "emails": [],
+        "gps": [],
+        "paths": [
+          "/...",
+          "/URL",
+          "/add/del",
+          "/admin",
+          "/bot_events.json",
+          "/bot_events.json.",
+          "/github.com",
+          "/n",
+          "/start",
+          "/welcome.png"
+        ]
+      },
+      "extracted": {
+        "md5": 0,
+        "sha1": 0,
+        "sha256": 0,
+        "sha512": 0,
+        "ips": 0,
+        "urls": 2,
+        "emails": 0,
+        "gps": 0
+      }
+    }
+  ]
+}
